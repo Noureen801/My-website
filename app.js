@@ -386,7 +386,7 @@ function renderPricing() {
 
 function renderContact() {
   const options = SERVICE_CATEGORIES.map(c => `<option>${c.name}</option>`).join("") + `<option>Not sure yet</option>`;
-  return `${pageHead("Contact Me", "Hire a Local SEO Expert in Pakistan", "Looking for support with local SEO, Google Business Profile optimization, SEO, content writing or social media planning? Tell me about your goals, and let's explore how I can help your business grow.", `<a href="/">Home</a> / Contact`)}
+  return `${pageHead("Contact Me", "Hire a Digital Marketing Expert in Pakistan", "Looking for support with local SEO, Google Business Profile optimization, SEO, content writing or social media planning? Tell me about your goals, and let's explore how I can help your business grow.", `<a href="/">Home</a> / Contact`)}
   <section>
     <div class="container grid grid-2 align-start">
       <div>
@@ -434,8 +434,8 @@ function renderNotFound() {
 /* ---------- Router ---------- */
 
 const ROUTES = [
-  { re: /^\/?$/, render: renderHome, title: "Noureen Aslam | Local SEO Expert Pakistan & SEO Executive", desc: "Local SEO expert in Pakistan. Noureen Aslam helps B2B SaaS & local businesses rank higher on Google Maps with Google Business Profile optimization, SEO, content & social media." },
-  { re: /^\/about$/, render: renderAbout, title: "About Noureen Aslam | Local SEO Expert Pakistan", desc: "About Noureen Aslam — Digital Marketing Executive and Local SEO expert in Gujranwala, Pakistan, helping B2B SaaS & local businesses grow on Google." },
+  { re: /^\/?$/, render: renderHome, title: "Noureen Aslam | Digital Marketing Expert Pakistan", desc: "Digital Marketing Expert in Pakistan. Noureen Aslam helps B2B SaaS & local businesses rank higher on Google Maps with Google Business Profile optimization, SEO, content & social media." },
+  { re: /^\/about$/, render: renderAbout, title: "About Noureen Aslam | Digital Marketing Expert Pakistan", desc: "About Noureen Aslam — Digital Marketing Expert in Gujranwala, Pakistan, helping B2B SaaS & local businesses grow on Google." },
   { re: /^\/services$/, render: renderServicesIndex, title: "Google Business Profile & Local SEO Services | Noureen Aslam", desc: "Local SEO, Google Business Profile optimization, SEO, content writing and social media services in Pakistan." },
   { re: /^\/services\/([a-z-]+)$/, render: (m) => renderCategory(m[1]), title: (m) => { const c = SERVICE_CATEGORIES.find(x => x.slug === m[1]); return (c ? c.name : "Services") + " | Noureen Aslam"; }, desc: (m) => { const c = SERVICE_CATEGORIES.find(x => x.slug === m[1]); return c ? c.name + " services in Pakistan by Noureen Aslam. " + c.short : "Detailed service list for Noureen Aslam."; } },
   { re: /^\/pricing$/, render: renderPricing, title: "Local SEO Packages & Pricing in Pakistan | Noureen Aslam", desc: "Local SEO and digital marketing packages in Pakistan — one-time projects from PKR 25,000, monthly plans from PKR 40,000." },
@@ -443,7 +443,7 @@ const ROUTES = [
   { re: /^\/portfolio\/([a-z-]+)$/, render: (m) => renderCase(m[1]), title: (m) => { const x = PROJECTS.find(y => y.slug === m[1]); return (x ? x.title : "Case Study") + " | Noureen Aslam"; }, desc: (m) => { const x = PROJECTS.find(y => y.slug === m[1]); return x ? x.title + " — local SEO case study by Noureen Aslam." : "Case study by Noureen Aslam."; } },
   { re: /^\/experience$/, render: renderExperience, title: "SEO Experience | Noureen Aslam", desc: "SEO and digital marketing experience — SEO Executive at SoftCr8ors, Digital Marketing Intern at Tech Life Fusion." },
   { re: /^\/education$/, render: renderEducation, title: "Education & Certifications | Noureen Aslam", desc: "BBIT at Virtual University of Pakistan and digital marketing certifications." },
-  { re: /^\/contact$/, render: renderContact, title: "Contact Noureen Aslam | Local SEO Expert Pakistan", desc: "Contact Noureen Aslam for local SEO, Google Business Profile optimization and digital marketing — WhatsApp, email or LinkedIn." }
+  { re: /^\/contact$/, render: renderContact, title: "Contact Noureen Aslam | Digital Marketing Expert Pakistan", desc: "Contact Noureen Aslam for local SEO, Google Business Profile optimization and digital marketing — WhatsApp, email or LinkedIn." }
 ];
 
 function currentPath() {
