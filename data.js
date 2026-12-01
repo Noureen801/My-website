@@ -5,7 +5,7 @@
 
 const SITE = {
   name: "Noureen Aslam",
-  title: "Digital Marketing Executive | SEO Executive | Content Writer | Social Media Manager & Marketer",
+  title: "Digital Marketing Expert | Content Writer | Social Media Manager & Marketer",
   email: "noureenaslam73@gmail.com",
   linkedin: "https://www.linkedin.com/in/noureen-digitalmarketer/",
   whatsappNumber: "923476792159",
@@ -18,7 +18,7 @@ const SITE = {
 
 
 const HERO = {
-  heading: "Local SEO Expert in Pakistan Helping Businesses Rank Higher on Google",
+  heading: "Digital Marketing Expert in Pakistan Helping Businesses Rank Higher on Google",
   sub: "I help B2B SaaS and local businesses in Pakistan and worldwide strengthen their online visibility — with local SEO, Google Business Profile optimization, SEO content and social media marketing.",
   skillsLine: "Digital Marketing| SEO | Content Writing | Local SEO | Google Business Profile | Social Media Management"
 };
@@ -36,7 +36,7 @@ const SKILLS = [
 
 const ABOUT = {
   paragraphs: [
-    "I am Noureen Aslam, a Digital Marketing Executive and Local SEO expert based in Gujranwala, Pakistan. I help B2B SaaS and software companies strengthen their online visibility — and local businesses get found on Google Maps by nearby customers.",
+    "I am Noureen Aslam, a Digital Marketing Expert based in Gujranwala, Pakistan. I help B2B SaaS and software companies strengthen their online visibility — and local businesses get found on Google Maps by nearby customers.",
     "My work covers local SEO, Google Business Profile optimization, SEO, content writing and social media marketing. Every project starts with research — keywords, competitors and the audience — before any work begins.",
     "I believe in honest, practical marketing: clear communication, work you can check, and no promised rankings I cannot control. If a result cannot be guaranteed, I say so before we start.",
     "This portfolio shows my services, sample projects and experience. If you want your business to show up higher on Google, take a look around — and when you are ready, let’s talk."
